@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+    /* header part */
+
+.headerpart{
+    background: blueviolet;
+    padding: 50px 0;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+ul ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.logomenu ul li{
+    display: inline-block;
+    /* justify-content: space-between; */
+}
+.logomenu{
+    text-align: center;
+}
+.logomenu ul li a{    
+    padding: 0 15px;
+    color: #fff;
+    font-size: 25px;
+    text-transform: uppercase;
+    transition: .4s;
+}
+
+.logomenu ul li a:hover{
+    color: teal;
+    
+}
